@@ -1,0 +1,6 @@
+{
+  "name": "PrismDrift",
+  "description": "Interactive glitch art, psychedelic pattern, and optical illusion live wallpaper studio with automatic battery saver optimization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
